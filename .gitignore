@@ -23,3 +23,7 @@ _testmain.go
 
 # Vim
 .*.sw?
+
+# Build output and local data
+/xlongener
+zimbabwe.txt
